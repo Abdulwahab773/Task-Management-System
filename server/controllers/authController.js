@@ -1,9 +1,8 @@
 import UserModel from "../models/UserModel.js";
 import nodemailer from "nodemailer";
 import { v4 as uuidv4 } from "uuid";
-import bcrypt, { hash } from "bcryptjs";
+import bcrypt from "bcryptjs";
 import jwt from "jsonwebtoken";
-import OtpModel from "../models/OtpModel.js";
 
 export const addUserController = async (req, res) => {
   try {

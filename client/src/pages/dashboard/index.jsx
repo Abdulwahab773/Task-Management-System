@@ -109,13 +109,20 @@ const Dashboard = () => {
     return null;
   };
 
+
+
+
+
+
+
   return (
     <div className="min-h-screen bg-gray-50 p-4 md:p-8">
       <div className="max-w-7xl mx-auto">
+
         {/* Stats Grid */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6 mb-8">
           {stats.map((stat, index) => (
-            <div key={index} className="bg-white rounded-lg shadow-sm p-6 flex items-start justify-between">
+            <div key={index} className="bg-white rounded-lg shadow-md p-6 flex items-start justify-between hover:scale-105 duration-300 cursor-pointer">
               <div>
                 <p className="text-gray-500 text-xs md:text-sm font-medium mb-2">{stat.title}</p>
                 <h2 className="text-3xl md:text-4xl font-bold text-gray-800 mb-1">{stat.value}</h2>
@@ -162,17 +169,18 @@ const Dashboard = () => {
         </div>
 
         {/* Tables Section */}
-        <div className="grid grid-cols-1 xl:grid-cols-2 gap-6 mt-8">
+        <div className="flex justify-between gap-6 mt-8">
+          
           {/* Tasks Table */}
-          <div className="bg-white rounded-lg shadow-sm overflow-hidden">
+          <div className="bg-white w-[60%] rounded-lg shadow-sm overflow-hidden">
             <div className="overflow-x-auto">
               <table className="w-full">
-                <thead className="bg-gray-50 border-b border-gray-200">
+                <thead className="border-b border-gray-400">
                   <tr>
-                    <th className="text-left py-3 px-4 text-xs font-semibold text-gray-600 uppercase tracking-wider">Task Title</th>
-                    <th className="text-left py-3 px-4 text-xs font-semibold text-gray-600 uppercase tracking-wider">Priority</th>
-                    <th className="text-left py-3 px-4 text-xs font-semibold text-gray-600 uppercase tracking-wider">Team</th>
-                    <th className="text-left py-3 px-4 text-xs font-semibold text-gray-600 uppercase tracking-wider">Created At</th>
+                    <th className="text-left py-3 px-4 text-xs font-bold text-gray-600 ">Task Title</th>
+                    <th className="text-left py-3 px-4 text-xs font-bold text-gray-600 ">Priority</th>
+                    <th className="text-left py-3 px-4 text-xs font-bold text-gray-600 ">Team</th>
+                    <th className="text-left py-3 px-4 text-xs font-bold text-gray-600 ">Created At</th>
                   </tr>
                 </thead>
                 <tbody className="divide-y divide-gray-200">
@@ -203,18 +211,22 @@ const Dashboard = () => {
             </div>
           </div>
 
+
+
           {/* Users Table */}
-          <div className="bg-white rounded-lg shadow-sm overflow-hidden">
+
+          <div className="bg-white h-[350px] rounded-lg shadow-sm overflow-hidden">
             <div className="overflow-x-auto">
               <table className="w-full">
-                <thead className="bg-gray-50 border-b border-gray-200">
+                <thead className="border-b border-gray-400">
                   <tr>
-                    <th className="text-left py-3 px-4 text-xs font-semibold text-gray-600 uppercase tracking-wider">Full Name</th>
-                    <th className="text-left py-3 px-4 text-xs font-semibold text-gray-600 uppercase tracking-wider">Status</th>
-                    <th className="text-left py-3 px-4 text-xs font-semibold text-gray-600 uppercase tracking-wider">Created At</th>
+                    <th className="text-left py-3 px-4 text-xs font-bold text-gray-600">Full Name</th>
+                    <th className="text-left py-3 px-4 text-xs font-bold text-gray-600">Status</th>
+                    <th className="text-left py-3 px-4 text-xs font-bold text-gray-600">Created At</th>
                   </tr>
                 </thead>
                 <tbody className="divide-y divide-gray-200">
+                  
                   {users.map((user, idx) => (
                     <tr key={idx} className="hover:bg-gray-50 transition-colors">
                       <td className="py-3 px-4">
@@ -243,6 +255,15 @@ const Dashboard = () => {
             </div>
           </div>
         </div>
+
+
+
+
+
+
+
+
+        
       </div>
     </div>
   );
